@@ -1,0 +1,931 @@
+{
+  "totalHits": 286,
+  "currentPage": 1,
+  "totalPages": 12,
+  "pageList": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "foodSearchCriteria": {
+    "dataType": [
+      "Foundation",
+      "SR Legacy",
+      "Survey (FNDDS)"
+    ],
+    "query": "onion",
+    "generalSearchInput": "onion",
+    "pageNumber": 1,
+    "numberOfResultsPerPage": 50,
+    "pageSize": 25,
+    "requireAllWords": false,
+    "foodTypes": [
+      "Foundation",
+      "SR Legacy",
+      "Survey (FNDDS)"
+    ]
+  },
+  "foods": [
+    {
+      "fdcId": 2709795,
+      "dataType": "Survey (FNDDS)",
+      "description": "Onions, raw",
+      "additionalDescriptions": "onions, NFS;red onions",
+      "commonNames": "",
+      "foodCategory": "Onions",
+      "foodCode": 75117020,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 160,
+          "id": 308297,
+          "modifier": "10205",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 whole",
+          "gramWeight": 148,
+          "id": 308298,
+          "modifier": "62368",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 15,
+          "id": 308299,
+          "modifier": "90000",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 slice",
+          "gramWeight": 15,
+          "id": 308295,
+          "modifier": "61935",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 ring",
+          "gramWeight": 5,
+          "id": 308296,
+          "modifier": "61820",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 332.18698
+    },
+    {
+      "fdcId": 2707633,
+      "dataType": "Survey (FNDDS)",
+      "description": "Bread, onion",
+      "additionalDescriptions": "pre-sliced or not",
+      "commonNames": "",
+      "foodCategory": "Yeast breads",
+      "foodCode": 51121110,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 slice, snack-size",
+          "gramWeight": 10,
+          "id": 299032,
+          "modifier": "62014",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cubic inch",
+          "gramWeight": 4.7,
+          "id": 299033,
+          "modifier": "51000",
+          "rank": 6,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 small or thin/very thin slice",
+          "gramWeight": 24,
+          "id": 299028,
+          "modifier": "64354",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 slice, crust not eaten",
+          "gramWeight": 14,
+          "id": 299031,
+          "modifier": "62011",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 31,
+          "id": 299034,
+          "modifier": "90000",
+          "rank": 7,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 medium or regular slice",
+          "gramWeight": 31,
+          "id": 299029,
+          "modifier": "64355",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 large or thick slice",
+          "gramWeight": 43,
+          "id": 299030,
+          "modifier": "61039",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 320.94403
+    },
+    {
+      "fdcId": 170000,
+      "dataType": "SR Legacy",
+      "description": "Onions, raw",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Vegetables and Vegetable Products",
+      "ndbNumber": 11282,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 320.94403
+    },
+    {
+      "fdcId": 2709794,
+      "dataType": "Survey (FNDDS)",
+      "description": "Onions, green, raw",
+      "additionalDescriptions": "scallions;spring onions",
+      "commonNames": "",
+      "foodCategory": "Onions",
+      "foodCode": 75117010,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 100,
+          "id": 308293,
+          "modifier": "10205",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 15,
+          "id": 308294,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 whole",
+          "gramWeight": 15,
+          "id": 308292,
+          "modifier": "62368",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 303.46817
+    },
+    {
+      "fdcId": 2709953,
+      "dataType": "Survey (FNDDS)",
+      "description": "Onions, green, cooked",
+      "additionalDescriptions": "with or without fat;scallions;spring onions",
+      "commonNames": "",
+      "foodCategory": "Onions",
+      "foodCode": 75221061,
+      "foodMeasures": [
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 15,
+          "id": 308825,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 whole",
+          "gramWeight": 15,
+          "id": 308824,
+          "modifier": "62368",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 225,
+          "id": 308823,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 302.42673
+    },
+    {
+      "fdcId": 2709952,
+      "dataType": "Survey (FNDDS)",
+      "description": "Onions, pearl, cooked",
+      "additionalDescriptions": "pickled or cocktail onions;with or without fat",
+      "commonNames": "",
+      "foodCategory": "Onions",
+      "foodCode": 75221030,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 185,
+          "id": 308820,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 93,
+          "id": 308822,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 pearl onion",
+          "gramWeight": 5,
+          "id": 308821,
+          "modifier": "61650",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 302.42673
+    },
+    {
+      "fdcId": 2705621,
+      "dataType": "Survey (FNDDS)",
+      "description": "Onion dip, regular",
+      "additionalDescriptions": "French onion dip;green onion dip;toasted onion dip",
+      "commonNames": "",
+      "foodCategory": "Dips, gravies, other sauces",
+      "foodCode": 12350220,
+      "foodMeasures": [
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 60,
+          "id": 291269,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 tablespoon",
+          "gramWeight": 15,
+          "id": 291267,
+          "modifier": "21000",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 individual container",
+          "gramWeight": 70,
+          "id": 291268,
+          "modifier": "60868",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 301.7451
+    },
+    {
+      "fdcId": 2705622,
+      "dataType": "Survey (FNDDS)",
+      "description": "Onion dip, light",
+      "additionalDescriptions": "reduced fat;toasted onion dip;green onion dip;low fat;nonfat;fat free;French onion dip",
+      "commonNames": "",
+      "foodCategory": "Dips, gravies, other sauces",
+      "foodCode": 12350225,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 tablespoon",
+          "gramWeight": 15,
+          "id": 291270,
+          "modifier": "21000",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 individual container",
+          "gramWeight": 70,
+          "id": 291271,
+          "modifier": "60868",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 60,
+          "id": 291272,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 300.25323
+    },
+    {
+      "fdcId": 2707634,
+      "dataType": "Survey (FNDDS)",
+      "description": "Bread, onion, toasted",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Yeast breads",
+      "foodCode": 51121120,
+      "foodMeasures": [
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 28,
+          "id": 299041,
+          "modifier": "90000",
+          "rank": 7,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cubic inch",
+          "gramWeight": 4.3,
+          "id": 299040,
+          "modifier": "51000",
+          "rank": 6,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 slice, crust not eaten",
+          "gramWeight": 13,
+          "id": 299038,
+          "modifier": "62011",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 slice, snack-size",
+          "gramWeight": 9,
+          "id": 299039,
+          "modifier": "62014",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 small or thin/very thin slice",
+          "gramWeight": 18,
+          "id": 299035,
+          "modifier": "64354",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 medium or regular slice",
+          "gramWeight": 28,
+          "id": 299036,
+          "modifier": "64355",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 large or thick slice",
+          "gramWeight": 39,
+          "id": 299037,
+          "modifier": "61039",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 293.20187
+    },
+    {
+      "fdcId": 169844,
+      "dataType": "SR Legacy",
+      "description": "DENNY'S, onion rings",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Restaurant Foods",
+      "ndbNumber": 36031,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 293.20187
+    },
+    {
+      "fdcId": 2710055,
+      "dataType": "Survey (FNDDS)",
+      "description": "Fried onion rings",
+      "additionalDescriptions": "battered or breaded",
+      "commonNames": "",
+      "foodCategory": "Fried vegetables",
+      "foodCode": 75415022,
+      "foodMeasures": [
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 120,
+          "id": 309092,
+          "modifier": "90000",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 50,
+          "id": 309090,
+          "modifier": "10205",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 fast food order",
+          "gramWeight": 120,
+          "id": 309091,
+          "modifier": "60761",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 ring",
+          "gramWeight": 10,
+          "id": 309089,
+          "modifier": "61820",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 293.20187
+    },
+    {
+      "fdcId": 2708245,
+      "dataType": "Survey (FNDDS)",
+      "description": "Onion flavored rings",
+      "additionalDescriptions": "Funyuns;all flavors",
+      "commonNames": "",
+      "foodCategory": "Tortilla, corn, other chips",
+      "foodCode": 54406010,
+      "foodMeasures": [
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 15,
+          "id": 301961,
+          "modifier": "90000",
+          "rank": 10,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 large single serving bag",
+          "gramWeight": 85,
+          "id": 301959,
+          "modifier": "64541",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 piece",
+          "gramWeight": 2,
+          "id": 301956,
+          "modifier": "61667",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 15,
+          "id": 301960,
+          "modifier": "10205",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 small single serving bag",
+          "gramWeight": 28,
+          "id": 301957,
+          "modifier": "64578",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 medium single serving bag",
+          "gramWeight": 57,
+          "id": 301958,
+          "modifier": "64579",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 293.20187
+    },
+    {
+      "fdcId": 2710796,
+      "dataType": "Survey (FNDDS)",
+      "description": "Onions, cooked, as ingredient",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Not included in a food category",
+      "foodCode": 99997510,
+      "foodMeasures": [],
+      "publishedDate": "2024-10-31",
+      "score": 293.20187
+    },
+    {
+      "fdcId": 170002,
+      "dataType": "SR Legacy",
+      "description": "Onions, dehydrated flakes",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Vegetables and Vegetable Products",
+      "ndbNumber": 11284,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 293.20187
+    },
+    {
+      "fdcId": 2710252,
+      "dataType": "Survey (FNDDS)",
+      "description": "Onions, for use on a sandwich",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Vegetables on a sandwich",
+      "foodCode": 89902040,
+      "foodMeasures": [
+        {
+          "disseminationText": "Guideline amount on regular sandwich",
+          "gramWeight": 15,
+          "id": 309860,
+          "modifier": "64546",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount on large sandwich",
+          "gramWeight": 30,
+          "id": 309861,
+          "modifier": "64547",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 15,
+          "id": 309862,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 293.20187
+    },
+    {
+      "fdcId": 790577,
+      "dataType": "Foundation",
+      "description": "Onions, red, raw",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Vegetables and Vegetable Products",
+      "ndbNumber": 100252,
+      "foodMeasures": [],
+      "publishedDate": "2020-04-01",
+      "score": 293.20187
+    },
+    {
+      "fdcId": 170008,
+      "dataType": "SR Legacy",
+      "description": "Onions, sweet, raw",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Vegetables and Vegetable Products",
+      "ndbNumber": 11294,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 293.20187
+    },
+    {
+      "fdcId": 170007,
+      "dataType": "SR Legacy",
+      "description": "Onions, welsh, raw",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Vegetables and Vegetable Products",
+      "ndbNumber": 11293,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 293.20187
+    },
+    {
+      "fdcId": 1104962,
+      "dataType": "Foundation",
+      "description": "Onions, white, raw",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Vegetables and Vegetable Products",
+      "ndbNumber": 100255,
+      "foodMeasures": [],
+      "publishedDate": "2020-10-30",
+      "score": 293.20187
+    },
+    {
+      "fdcId": 790646,
+      "dataType": "Foundation",
+      "description": "Onions, yellow, raw",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Vegetables and Vegetable Products",
+      "ndbNumber": 100253,
+      "foodMeasures": [],
+      "publishedDate": "2020-04-01",
+      "score": 293.20187
+    },
+    {
+      "fdcId": 170004,
+      "dataType": "SR Legacy",
+      "description": "Onions, yellow, sauteed",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Vegetables and Vegetable Products",
+      "ndbNumber": 11286,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 293.20187
+    },
+    {
+      "fdcId": 2710108,
+      "dataType": "Survey (FNDDS)",
+      "description": "Soup, French onion",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Soups, cream-based",
+      "foodCode": 75608100,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 can",
+          "gramWeight": 525,
+          "id": 309249,
+          "modifier": "60482",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 245,
+          "id": 309248,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 individual container",
+          "gramWeight": 440,
+          "id": 309250,
+          "modifier": "60868",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 245,
+          "id": 309251,
+          "modifier": "90000",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 293.20187
+    },
+    {
+      "fdcId": 171327,
+      "dataType": "SR Legacy",
+      "description": "Spices, onion powder",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Spices and Herbs",
+      "ndbNumber": 2026,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 293.20187
+    },
+    {
+      "fdcId": 2705445,
+      "dataType": "Survey (FNDDS)",
+      "description": "Onion dip, yogurt based",
+      "additionalDescriptions": "greek yogurt based;green onion dip;toasted onion dip;French onion dip;regular or light",
+      "commonNames": "",
+      "foodCategory": "Dips, gravies, other sauces",
+      "foodCode": 11440030,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 individual container",
+          "gramWeight": 70,
+          "id": 290801,
+          "modifier": "60868",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 60,
+          "id": 290802,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 tablespoon",
+          "gramWeight": 15,
+          "id": 290800,
+          "modifier": "21000",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 277.3084
+    },
+    {
+      "fdcId": 2709951,
+      "dataType": "Survey (FNDDS)",
+      "description": "Onions, cooked, fat added",
+      "additionalDescriptions": "NS as to fat added;from restaurant",
+      "commonNames": "",
+      "foodCategory": "Onions",
+      "foodCode": 75221021,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 slice",
+          "gramWeight": 15,
+          "id": 308817,
+          "modifier": "61935",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 108,
+          "id": 308819,
+          "modifier": "90000",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 whole",
+          "gramWeight": 151,
+          "id": 308818,
+          "modifier": "62368",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 215,
+          "id": 308816,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 273.06567
+    }
+  ]
+}

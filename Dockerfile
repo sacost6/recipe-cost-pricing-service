@@ -12,5 +12,5 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
 COPY --from=build /app/publish ./
-EXPOSE 8080 8081
+EXPOSE 8080
 ENTRYPOINT ["dotnet", "RecipeCost.Pricing.dll"]

@@ -1,0 +1,1207 @@
+{
+  "totalHits": 463,
+  "currentPage": 1,
+  "totalPages": 19,
+  "pageList": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "foodSearchCriteria": {
+    "dataType": [
+      "Foundation",
+      "SR Legacy",
+      "Survey (FNDDS)"
+    ],
+    "query": "milk",
+    "generalSearchInput": "milk",
+    "pageNumber": 1,
+    "numberOfResultsPerPage": 50,
+    "pageSize": 25,
+    "requireAllWords": false,
+    "foodTypes": [
+      "Foundation",
+      "SR Legacy",
+      "Survey (FNDDS)"
+    ]
+  },
+  "foods": [
+    {
+      "fdcId": 2705413,
+      "dataType": "Survey (FNDDS)",
+      "description": "Coconut milk",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Plant-based milk",
+      "foodCode": 11370000,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 244,
+          "id": 290648,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per fl oz of beverage",
+          "gramWeight": 2.5,
+          "id": 290650,
+          "modifier": "63480",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 244,
+          "id": 290652,
+          "modifier": "90000",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 30.5,
+          "id": 290649,
+          "modifier": "30000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per cup of hot cereal",
+          "gramWeight": 61,
+          "id": 290651,
+          "modifier": "63546",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 235.45265
+    },
+    {
+      "fdcId": 174980,
+      "dataType": "SR Legacy",
+      "description": "Crackers, milk",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Baked Products",
+      "ndbNumber": 18223,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 235.45265
+    },
+    {
+      "fdcId": 2708159,
+      "dataType": "Survey (FNDDS)",
+      "description": "Crackers, milk",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Crackers, excludes saltines",
+      "foodCode": 54308000,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 cracker",
+          "gramWeight": 10,
+          "id": 301458,
+          "modifier": "60609",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 18,
+          "id": 301459,
+          "modifier": "90000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 235.45265
+    },
+    {
+      "fdcId": 2705395,
+      "dataType": "Survey (FNDDS)",
+      "description": "Goat milk",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Milk, whole",
+      "foodCode": 11116000,
+      "foodMeasures": [
+        {
+          "disseminationText": "Guideline amount per cup of hot cereal",
+          "gramWeight": 61,
+          "id": 290568,
+          "modifier": "63546",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 244,
+          "id": 290569,
+          "modifier": "90000",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 30.5,
+          "id": 290566,
+          "modifier": "30000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 244,
+          "id": 290565,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per fl oz of beverage",
+          "gramWeight": 2.5,
+          "id": 290567,
+          "modifier": "63480",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 235.45265
+    },
+    {
+      "fdcId": 2705383,
+      "dataType": "Survey (FNDDS)",
+      "description": "Milk, human",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Human milk",
+      "foodCode": 11000000,
+      "foodMeasures": [
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 0,
+          "id": 290507,
+          "modifier": "90000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 246,
+          "id": 290506,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 30.8,
+          "id": 290508,
+          "modifier": "30000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 235.45265
+    },
+    {
+      "fdcId": 2705501,
+      "dataType": "Survey (FNDDS)",
+      "description": "Milk, malted",
+      "additionalDescriptions": "Ovaltine",
+      "commonNames": "",
+      "foodCategory": "Flavored milk, reduced fat",
+      "foodCode": 11526000,
+      "foodMeasures": [
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 256,
+          "id": 290996,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 32,
+          "id": 290995,
+          "modifier": "30000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 256,
+          "id": 290994,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 235.45265
+    },
+    {
+      "fdcId": 2705384,
+      "dataType": "Survey (FNDDS)",
+      "description": "Milk, NFS",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Milk, reduced fat",
+      "foodCode": 11100000,
+      "foodMeasures": [
+        {
+          "disseminationText": "Guideline amount per fl oz of beverage",
+          "gramWeight": 2.5,
+          "id": 290512,
+          "modifier": "63480",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 30.5,
+          "id": 290510,
+          "modifier": "30000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per cup of hot cereal",
+          "gramWeight": 61,
+          "id": 290513,
+          "modifier": "63546",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 244,
+          "id": 290509,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 individual school container",
+          "gramWeight": 244,
+          "id": 290511,
+          "modifier": "64294",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 244,
+          "id": 290514,
+          "modifier": "90000",
+          "rank": 6,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 235.45265
+    },
+    {
+      "fdcId": 2705385,
+      "dataType": "Survey (FNDDS)",
+      "description": "Milk, whole",
+      "additionalDescriptions": "leche fresca",
+      "commonNames": "",
+      "foodCategory": "Milk, whole",
+      "foodCode": 11111000,
+      "foodMeasures": [
+        {
+          "disseminationText": "Guideline amount per fl oz of beverage",
+          "gramWeight": 2.5,
+          "id": 290518,
+          "modifier": "63480",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 244,
+          "id": 290520,
+          "modifier": "90000",
+          "rank": 6,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 individual school container",
+          "gramWeight": 244,
+          "id": 290517,
+          "modifier": "64294",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 244,
+          "id": 290515,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per cup of hot cereal",
+          "gramWeight": 61,
+          "id": 290519,
+          "modifier": "63546",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 30.5,
+          "id": 290516,
+          "modifier": "30000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 235.45265
+    },
+    {
+      "fdcId": 2705412,
+      "dataType": "Survey (FNDDS)",
+      "description": "Oat milk",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Plant-based milk",
+      "foodCode": 11360200,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 30.5,
+          "id": 290644,
+          "modifier": "30000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 244,
+          "id": 290643,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 244,
+          "id": 290647,
+          "modifier": "90000",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per fl oz of beverage",
+          "gramWeight": 2.5,
+          "id": 290645,
+          "modifier": "63480",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per cup of hot cereal",
+          "gramWeight": 61,
+          "id": 290646,
+          "modifier": "63546",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 235.45265
+    },
+    {
+      "fdcId": 2705411,
+      "dataType": "Survey (FNDDS)",
+      "description": "Rice milk",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Plant-based milk",
+      "foodCode": 11360000,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 30.5,
+          "id": 290639,
+          "modifier": "30000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per fl oz of beverage",
+          "gramWeight": 2.5,
+          "id": 290640,
+          "modifier": "63480",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 244,
+          "id": 290638,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per cup of hot cereal",
+          "gramWeight": 61,
+          "id": 290641,
+          "modifier": "63546",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 244,
+          "id": 290642,
+          "modifier": "90000",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 235.45265
+    },
+    {
+      "fdcId": 2705477,
+      "dataType": "Survey (FNDDS)",
+      "description": "Chocolate milk, Nesquik, NS as to type of milk",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Flavored milk, reduced fat",
+      "foodCode": 11513380,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 31,
+          "id": 290906,
+          "modifier": "30000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 248,
+          "id": 290905,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 248,
+          "id": 290907,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 235.10925
+    },
+    {
+      "fdcId": 2705478,
+      "dataType": "Survey (FNDDS)",
+      "description": "Chocolate milk, Nesquik, made with non-dairy milk",
+      "additionalDescriptions": "made with water;almond, coconut, rice, or soy milk",
+      "commonNames": "",
+      "foodCategory": "Plant-based milk",
+      "foodCode": 11513385,
+      "foodMeasures": [
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 248,
+          "id": 290910,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 248,
+          "id": 290908,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 31,
+          "id": 290909,
+          "modifier": "30000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 231.20802
+    },
+    {
+      "fdcId": 167686,
+      "dataType": "SR Legacy",
+      "description": "Milk dessert, frozen, milk-fat free, chocolate",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Sweets",
+      "ndbNumber": 42131,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 224.51433
+    },
+    {
+      "fdcId": 173459,
+      "dataType": "SR Legacy",
+      "description": "Protein supplement, milk based, Muscle Milk, powder",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Dairy and Egg Products",
+      "ndbNumber": 1223,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 224.51433
+    },
+    {
+      "fdcId": 2705408,
+      "dataType": "Survey (FNDDS)",
+      "description": "Almond milk, chocolate",
+      "additionalDescriptions": "cashew or other nut milk",
+      "commonNames": "",
+      "foodCategory": "Plant-based milk",
+      "foodCode": 11350010,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 244,
+          "id": 290625,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 244,
+          "id": 290627,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 30.5,
+          "id": 290626,
+          "modifier": "30000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 223.30582
+    },
+    {
+      "fdcId": 2705407,
+      "dataType": "Survey (FNDDS)",
+      "description": "Almond milk, sweetened",
+      "additionalDescriptions": "cashew or other nut milk",
+      "commonNames": "",
+      "foodCategory": "Plant-based milk",
+      "foodCode": 11350000,
+      "foodMeasures": [
+        {
+          "disseminationText": "Guideline amount per fl oz of beverage",
+          "gramWeight": 2.5,
+          "id": 290622,
+          "modifier": "63480",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 244,
+          "id": 290620,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 244,
+          "id": 290624,
+          "modifier": "90000",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per cup of hot cereal",
+          "gramWeight": 61,
+          "id": 290623,
+          "modifier": "63546",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 30.5,
+          "id": 290621,
+          "modifier": "30000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 223.30582
+    },
+    {
+      "fdcId": 2705507,
+      "dataType": "Survey (FNDDS)",
+      "description": "Milk shake with malt",
+      "additionalDescriptions": "malted milk with ice cream",
+      "commonNames": "",
+      "foodCategory": "Milk shakes and other dairy drinks",
+      "foodCode": 11541400,
+      "foodMeasures": [
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 280,
+          "id": 291016,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 milkshake (10 fl oz)",
+          "gramWeight": 280,
+          "id": 291015,
+          "modifier": "61459",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 28,
+          "id": 291014,
+          "modifier": "30000",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 223.30582
+    },
+    {
+      "fdcId": 2705409,
+      "dataType": "Survey (FNDDS)",
+      "description": "Almond milk, unsweetened",
+      "additionalDescriptions": "cashew or other nut milk;light",
+      "commonNames": "",
+      "foodCategory": "Plant-based milk",
+      "foodCode": 11350020,
+      "foodMeasures": [
+        {
+          "disseminationText": "Guideline amount per fl oz of beverage",
+          "gramWeight": 2.5,
+          "id": 290630,
+          "modifier": "63480",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 30.5,
+          "id": 290629,
+          "modifier": "30000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 244,
+          "id": 290628,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 244,
+          "id": 290632,
+          "modifier": "90000",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per cup of hot cereal",
+          "gramWeight": 61,
+          "id": 290631,
+          "modifier": "63546",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 222.74107
+    },
+    {
+      "fdcId": 2705410,
+      "dataType": "Survey (FNDDS)",
+      "description": "Almond milk, NFS",
+      "additionalDescriptions": "NS as to sweetened;cashew or other nut milk",
+      "commonNames": "",
+      "foodCategory": "Plant-based milk",
+      "foodCode": 11350040,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 30.5,
+          "id": 290634,
+          "modifier": "30000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 244,
+          "id": 290633,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 244,
+          "id": 290637,
+          "modifier": "90000",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per fl oz of beverage",
+          "gramWeight": 2.5,
+          "id": 290635,
+          "modifier": "63480",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per cup of hot cereal",
+          "gramWeight": 61,
+          "id": 290636,
+          "modifier": "63546",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 222.24924
+    },
+    {
+      "fdcId": 171942,
+      "dataType": "SR Legacy",
+      "description": "Beverages, rice milk, unsweetened",
+      "additionalDescriptions": "",
+      "commonNames": "ricemilk, rice milk",
+      "foodCategory": "Beverages",
+      "ndbNumber": 14639,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 220.76833
+    },
+    {
+      "fdcId": 2710506,
+      "dataType": "Survey (FNDDS)",
+      "description": "Tea, hot, with milk",
+      "additionalDescriptions": "chai tea latte;Indian Masala chai;NS as to type;spiced milk tea;tea latte",
+      "commonNames": "",
+      "foodCategory": "Tea",
+      "foodCode": 92306800,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 240,
+          "id": 311107,
+          "modifier": "10205",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 30,
+          "id": 311106,
+          "modifier": "30000",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 large",
+          "gramWeight": 600,
+          "id": 311110,
+          "modifier": "60919",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 small",
+          "gramWeight": 360,
+          "id": 311108,
+          "modifier": "62015",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 360,
+          "id": 311111,
+          "modifier": "90000",
+          "rank": 6,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 medium",
+          "gramWeight": 480,
+          "id": 311109,
+          "modifier": "61238",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 220.03117
+    },
+    {
+      "fdcId": 2705399,
+      "dataType": "Survey (FNDDS)",
+      "description": "Milk, evaporated, whole",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Milk, whole",
+      "foodCode": 11211050,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 31.5,
+          "id": 290586,
+          "modifier": "30000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per fl oz of beverage",
+          "gramWeight": 2.6,
+          "id": 290587,
+          "modifier": "63480",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 16,
+          "id": 290589,
+          "modifier": "90000",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 252,
+          "id": 290585,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per cup of hot cereal",
+          "gramWeight": 63,
+          "id": 290588,
+          "modifier": "63546",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 215.34378
+    },
+    {
+      "fdcId": 167587,
+      "dataType": "SR Legacy",
+      "description": "Candies, milk chocolate",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Sweets",
+      "ndbNumber": 19120,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 215.12338
+    },
+    {
+      "fdcId": 2705517,
+      "dataType": "Survey (FNDDS)",
+      "description": "Chocolate milk drink",
+      "additionalDescriptions": "other flavors;Yoo-hoo",
+      "commonNames": "",
+      "foodCategory": "Milk shakes and other dairy drinks",
+      "foodCode": 11560000,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 248,
+          "id": 291064,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 31,
+          "id": 291065,
+          "modifier": "30000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 248,
+          "id": 291066,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 215.12338
+    },
+    {
+      "fdcId": 2705466,
+      "dataType": "Survey (FNDDS)",
+      "description": "Chocolate milk, NFS",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Flavored milk, lowfat",
+      "foodCode": 11511000,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 248,
+          "id": 290866,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 fl oz",
+          "gramWeight": 31,
+          "id": 290867,
+          "modifier": "30000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 248,
+          "id": 290869,
+          "modifier": "90000",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 individual school container",
+          "gramWeight": 248,
+          "id": 290868,
+          "modifier": "64294",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 215.12338
+    }
+  ]
+}

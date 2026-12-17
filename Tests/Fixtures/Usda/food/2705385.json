@@ -1,0 +1,144 @@
+{
+  "foodClass": "Survey",
+  "description": "Milk, whole",
+  "foodAttributes": [
+    {
+      "id": 3309177,
+      "value": "leche fresca",
+      "foodAttributeType": {
+        "id": 1001,
+        "name": "Additional Description",
+        "description": "Additional descriptions for the food."
+      },
+      "rank": 2
+    },
+    {
+      "id": 3318825,
+      "value": "Moisture change: 0%",
+      "foodAttributeType": {
+        "id": 1002,
+        "name": "Adjustments",
+        "description": "Adjustments made to foods, including moisture changes"
+      }
+    },
+    {
+      "id": 3298317,
+      "name": "WWEIA Category number",
+      "value": "1002",
+      "foodAttributeType": {
+        "id": 999,
+        "name": "Attribute",
+        "description": "Generic attributes"
+      }
+    },
+    {
+      "id": 3298318,
+      "name": "WWEIA Category description",
+      "value": "Milk, whole",
+      "foodAttributeType": {
+        "id": 999,
+        "name": "Attribute",
+        "description": "Generic attributes"
+      }
+    }
+  ],
+  "foodCode": "11111000",
+  "startDate": "1/1/2021",
+  "endDate": "12/31/2023",
+  "wweiaFoodCategory": {
+    "wweiaFoodCategoryDescription": "Milk, whole",
+    "wweiaFoodCategoryCode": 3298318
+  },
+  "fdcId": 2705385,
+  "dataType": "Survey (FNDDS)",
+  "foodPortions": [
+    {
+      "id": 290518,
+      "measureUnit": {
+        "id": 9999,
+        "name": "undetermined",
+        "abbreviation": "undetermined"
+      },
+      "modifier": "63480",
+      "gramWeight": 2.5,
+      "portionDescription": "Guideline amount per fl oz of beverage",
+      "sequenceNumber": 4
+    },
+    {
+      "id": 290520,
+      "measureUnit": {
+        "id": 9999,
+        "name": "undetermined",
+        "abbreviation": "undetermined"
+      },
+      "modifier": "90000",
+      "gramWeight": 244,
+      "portionDescription": "Quantity not specified",
+      "sequenceNumber": 6
+    },
+    {
+      "id": 290517,
+      "measureUnit": {
+        "id": 9999,
+        "name": "undetermined",
+        "abbreviation": "undetermined"
+      },
+      "modifier": "64294",
+      "gramWeight": 244,
+      "portionDescription": "1 individual school container",
+      "sequenceNumber": 3
+    },
+    {
+      "id": 290515,
+      "measureUnit": {
+        "id": 9999,
+        "name": "undetermined",
+        "abbreviation": "undetermined"
+      },
+      "modifier": "10205",
+      "gramWeight": 244,
+      "portionDescription": "1 cup",
+      "sequenceNumber": 1
+    },
+    {
+      "id": 290519,
+      "measureUnit": {
+        "id": 9999,
+        "name": "undetermined",
+        "abbreviation": "undetermined"
+      },
+      "modifier": "63546",
+      "gramWeight": 61,
+      "portionDescription": "Guideline amount per cup of hot cereal",
+      "sequenceNumber": 5
+    },
+    {
+      "id": 290516,
+      "measureUnit": {
+        "id": 9999,
+        "name": "undetermined",
+        "abbreviation": "undetermined"
+      },
+      "modifier": "30000",
+      "gramWeight": 30.5,
+      "portionDescription": "1 fl oz",
+      "sequenceNumber": 2
+    }
+  ],
+  "publicationDate": "10/31/2024",
+  "inputFoods": [
+    {
+      "id": 124272,
+      "unit": "GM",
+      "portionDescription": "NONE",
+      "portionCode": "0",
+      "foodDescription": "Milk, whole, 3.25% milkfat, with added vitamin D",
+      "retentionCode": 0,
+      "amount": 100,
+      "ingredientWeight": 100,
+      "ingredientCode": 1077,
+      "ingredientDescription": "Milk, whole, 3.25% milkfat, with added vitamin D",
+      "sequenceNumber": 1
+    }
+  ]
+}

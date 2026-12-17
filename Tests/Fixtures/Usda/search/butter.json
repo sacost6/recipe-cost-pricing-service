@@ -1,0 +1,1214 @@
+{
+  "totalHits": 323,
+  "currentPage": 1,
+  "totalPages": 13,
+  "pageList": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "foodSearchCriteria": {
+    "dataType": [
+      "Foundation",
+      "SR Legacy",
+      "Survey (FNDDS)"
+    ],
+    "query": "butter",
+    "generalSearchInput": "butter",
+    "pageNumber": 1,
+    "numberOfResultsPerPage": 50,
+    "pageSize": 25,
+    "requireAllWords": false,
+    "foodTypes": [
+      "Foundation",
+      "SR Legacy",
+      "Survey (FNDDS)"
+    ]
+  },
+  "foods": [
+    {
+      "fdcId": 171314,
+      "dataType": "SR Legacy",
+      "description": "Butter, Clarified butter (ghee)",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Dairy and Egg Products",
+      "ndbNumber": 1323,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 271.77344
+    },
+    {
+      "fdcId": 2710302,
+      "dataType": "Survey (FNDDS)",
+      "description": "Fruit butter",
+      "additionalDescriptions": "apple or pumpkin butter",
+      "commonNames": "",
+      "foodCategory": "Jams, syrups, toppings",
+      "foodCode": 91403000,
+      "foodMeasures": [
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 20,
+          "id": 310047,
+          "modifier": "90000",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per slice of bread/roll",
+          "gramWeight": 10,
+          "id": 310046,
+          "modifier": "63484",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 tablespoon",
+          "gramWeight": 20,
+          "id": 310045,
+          "modifier": "21000",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 255.77142
+    },
+    {
+      "fdcId": 2710156,
+      "dataType": "Survey (FNDDS)",
+      "description": "Butter, tub",
+      "additionalDescriptions": "butter-oil blend;individual container",
+      "commonNames": "",
+      "foodCategory": "Butter and animal fats",
+      "foodCode": 81101010,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 pat",
+          "gramWeight": 7,
+          "id": 309461,
+          "modifier": "61631",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 individual container",
+          "gramWeight": 5,
+          "id": 309462,
+          "modifier": "60868",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per slice of bread/roll",
+          "gramWeight": 7,
+          "id": 309463,
+          "modifier": "63484",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount on regular sandwich",
+          "gramWeight": 14,
+          "id": 309464,
+          "modifier": "64546",
+          "rank": 6,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 224,
+          "id": 309459,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount on large sandwich",
+          "gramWeight": 28,
+          "id": 309465,
+          "modifier": "64547",
+          "rank": 7,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 14,
+          "id": 309466,
+          "modifier": "90000",
+          "rank": 8,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 tablespoon",
+          "gramWeight": 14,
+          "id": 309460,
+          "modifier": "21000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 254.48648
+    },
+    {
+      "fdcId": 2710157,
+      "dataType": "Survey (FNDDS)",
+      "description": "Butter, light",
+      "additionalDescriptions": "light butter-oil blend;stick or tub",
+      "commonNames": "",
+      "foodCategory": "Butter and animal fats",
+      "foodCode": 81101520,
+      "foodMeasures": [
+        {
+          "disseminationText": "Guideline amount on large sandwich",
+          "gramWeight": 28,
+          "id": 309473,
+          "modifier": "64547",
+          "rank": 7,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 individual container",
+          "gramWeight": 5,
+          "id": 309470,
+          "modifier": "60868",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per slice of bread/roll",
+          "gramWeight": 7,
+          "id": 309471,
+          "modifier": "63484",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 tablespoon",
+          "gramWeight": 14,
+          "id": 309468,
+          "modifier": "21000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 224,
+          "id": 309467,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 pat",
+          "gramWeight": 7,
+          "id": 309469,
+          "modifier": "61631",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 14,
+          "id": 309474,
+          "modifier": "90000",
+          "rank": 8,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount on regular sandwich",
+          "gramWeight": 14,
+          "id": 309472,
+          "modifier": "64546",
+          "rank": 6,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 253.96844
+    },
+    {
+      "fdcId": 2707533,
+      "dataType": "Survey (FNDDS)",
+      "description": "Almond butter",
+      "additionalDescriptions": "NS as to type",
+      "commonNames": "",
+      "foodCategory": "Nuts and seeds",
+      "foodCode": 42200500,
+      "foodMeasures": [
+        {
+          "disseminationText": "Guideline amount per sandwich",
+          "gramWeight": 32,
+          "id": 298546,
+          "modifier": "64616",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per slice of bread/roll",
+          "gramWeight": 16,
+          "id": 298545,
+          "modifier": "63484",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 32,
+          "id": 298547,
+          "modifier": "90000",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 tablespoon",
+          "gramWeight": 16,
+          "id": 298544,
+          "modifier": "21000",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 246.46289
+    },
+    {
+      "fdcId": 2710154,
+      "dataType": "Survey (FNDDS)",
+      "description": "Butter, NFS",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Butter and animal fats",
+      "foodCode": 81100500,
+      "foodMeasures": [
+        {
+          "disseminationText": "Guideline amount on regular sandwich",
+          "gramWeight": 14,
+          "id": 309448,
+          "modifier": "64546",
+          "rank": 6,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 14,
+          "id": 309450,
+          "modifier": "90000",
+          "rank": 8,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 individual container",
+          "gramWeight": 5,
+          "id": 309446,
+          "modifier": "60868",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 pat",
+          "gramWeight": 7,
+          "id": 309445,
+          "modifier": "61631",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount on large sandwich",
+          "gramWeight": 28,
+          "id": 309449,
+          "modifier": "64547",
+          "rank": 7,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 224,
+          "id": 309443,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per slice of bread/roll",
+          "gramWeight": 7,
+          "id": 309447,
+          "modifier": "63484",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 tablespoon",
+          "gramWeight": 14,
+          "id": 309444,
+          "modifier": "21000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 246.46289
+    },
+    {
+      "fdcId": 173410,
+      "dataType": "SR Legacy",
+      "description": "Butter, salted",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Dairy and Egg Products",
+      "ndbNumber": 1001,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 246.46289
+    },
+    {
+      "fdcId": 2710155,
+      "dataType": "Survey (FNDDS)",
+      "description": "Butter, stick",
+      "additionalDescriptions": "pat",
+      "commonNames": "",
+      "foodCategory": "Butter and animal fats",
+      "foodCode": 81101000,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 stick",
+          "gramWeight": 113,
+          "id": 309453,
+          "modifier": "62239",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per slice of bread/roll",
+          "gramWeight": 7,
+          "id": 309455,
+          "modifier": "63484",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 14,
+          "id": 309458,
+          "modifier": "90000",
+          "rank": 8,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount on regular sandwich",
+          "gramWeight": 14,
+          "id": 309456,
+          "modifier": "64546",
+          "rank": 6,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount on large sandwich",
+          "gramWeight": 28,
+          "id": 309457,
+          "modifier": "64547",
+          "rank": 7,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 224,
+          "id": 309451,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 pat",
+          "gramWeight": 7,
+          "id": 309454,
+          "modifier": "61631",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 tablespoon",
+          "gramWeight": 14,
+          "id": 309452,
+          "modifier": "21000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 246.46289
+    },
+    {
+      "fdcId": 2707536,
+      "dataType": "Survey (FNDDS)",
+      "description": "Cashew butter",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Nuts and seeds",
+      "foodCode": 42201000,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 tablespoon",
+          "gramWeight": 16,
+          "id": 298554,
+          "modifier": "21000",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per sandwich",
+          "gramWeight": 32,
+          "id": 298556,
+          "modifier": "64616",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 32,
+          "id": 298557,
+          "modifier": "90000",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per slice of bread/roll",
+          "gramWeight": 16,
+          "id": 298555,
+          "modifier": "63484",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 246.46289
+    },
+    {
+      "fdcId": 174987,
+      "dataType": "SR Legacy",
+      "description": "Croissants, butter",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Baked Products",
+      "ndbNumber": 18239,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 246.46289
+    },
+    {
+      "fdcId": 2710179,
+      "dataType": "Survey (FNDDS)",
+      "description": "Honey butter",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Butter and animal fats",
+      "foodCode": 81322000,
+      "foodMeasures": [
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 14,
+          "id": 309566,
+          "modifier": "90000",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per slice of bread/roll",
+          "gramWeight": 7,
+          "id": 309565,
+          "modifier": "63484",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 tablespoon",
+          "gramWeight": 14,
+          "id": 309564,
+          "modifier": "21000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 224,
+          "id": 309563,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 246.46289
+    },
+    {
+      "fdcId": 2707537,
+      "dataType": "Survey (FNDDS)",
+      "description": "Peanut butter",
+      "additionalDescriptions": "NS as to type",
+      "commonNames": "",
+      "foodCategory": "Nuts and seeds",
+      "foodCode": 42202000,
+      "foodMeasures": [
+        {
+          "disseminationText": "Guideline amount per sandwich",
+          "gramWeight": 32,
+          "id": 298561,
+          "modifier": "64616",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 32,
+          "id": 298562,
+          "modifier": "90000",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 single serving",
+          "gramWeight": 45,
+          "id": 298559,
+          "modifier": "62874",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 tablespoon",
+          "gramWeight": 16,
+          "id": 298558,
+          "modifier": "21000",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per slice of bread/roll",
+          "gramWeight": 16,
+          "id": 298560,
+          "modifier": "63484",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 246.46289
+    },
+    {
+      "fdcId": 2710170,
+      "dataType": "Survey (FNDDS)",
+      "description": "Lemon-butter sauce",
+      "additionalDescriptions": "butter sauce",
+      "commonNames": "",
+      "foodCategory": "Dips, gravies, other sauces",
+      "foodCode": 81301020,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 tablespoon",
+          "gramWeight": 16,
+          "id": 309533,
+          "modifier": "21000",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 32,
+          "id": 309534,
+          "modifier": "90000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 235.96144
+    },
+    {
+      "fdcId": 2707952,
+      "dataType": "Survey (FNDDS)",
+      "description": "Cookie, peanut butter",
+      "additionalDescriptions": "peanut butter wafers",
+      "commonNames": "",
+      "foodCategory": "Cookies and brownies",
+      "foodCode": 53234000,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 large",
+          "gramWeight": 45,
+          "id": 300581,
+          "modifier": "60919",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 small",
+          "gramWeight": 20,
+          "id": 300579,
+          "modifier": "62015",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 medium",
+          "gramWeight": 30,
+          "id": 300580,
+          "modifier": "61238",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 60,
+          "id": 300582,
+          "modifier": "90000",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 miniature/bite size",
+          "gramWeight": 5,
+          "id": 300578,
+          "modifier": "64233",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 234.74606
+    },
+    {
+      "fdcId": 2710163,
+      "dataType": "Survey (FNDDS)",
+      "description": "Butter replacement, powder",
+      "additionalDescriptions": "Butter Buds;Molly McButter",
+      "commonNames": "",
+      "foodCategory": "Margarine",
+      "foodCode": 81106010,
+      "foodMeasures": [
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 2,
+          "id": 309514,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 100,
+          "id": 309512,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 tablespoon",
+          "gramWeight": 5,
+          "id": 309513,
+          "modifier": "21000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 233.79735
+    },
+    {
+      "fdcId": 2707550,
+      "dataType": "Survey (FNDDS)",
+      "description": "Peanut butter sandwich, with regular peanut butter, on white bread",
+      "additionalDescriptions": "NS as to type of peanut butter",
+      "commonNames": "",
+      "foodCategory": "Peanut butter and jelly sandwiches",
+      "foodCode": 42301015,
+      "foodMeasures": [
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 92,
+          "id": 298607,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 sandwich (1 slice bread)",
+          "gramWeight": 46,
+          "id": 298606,
+          "modifier": "64719",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 sandwich",
+          "gramWeight": 92,
+          "id": 298605,
+          "modifier": "61853",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 233.4974
+    },
+    {
+      "fdcId": 2707551,
+      "dataType": "Survey (FNDDS)",
+      "description": "Peanut butter sandwich, with regular peanut butter, on wheat bread",
+      "additionalDescriptions": "NS as to type of peanut butter;multigrain, whole grain, whole wheat",
+      "commonNames": "",
+      "foodCategory": "Peanut butter and jelly sandwiches",
+      "foodCode": 42301020,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 sandwich",
+          "gramWeight": 92,
+          "id": 298608,
+          "modifier": "61853",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 sandwich (1 slice bread)",
+          "gramWeight": 46,
+          "id": 298609,
+          "modifier": "64719",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 92,
+          "id": 298610,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 231.16666
+    },
+    {
+      "fdcId": 2708147,
+      "dataType": "Survey (FNDDS)",
+      "description": "Crackers, butter, flavored",
+      "additionalDescriptions": "Pringles Cracker Stix;Keebler Town House Flipsides, all flavors;Sociables;butter and pretzel crackers;vegetable crackers",
+      "commonNames": "",
+      "foodCategory": "Crackers, excludes saltines",
+      "foodCode": 54301020,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 sleeve",
+          "gramWeight": 115,
+          "id": 301378,
+          "modifier": "63958",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 miniature/bite size",
+          "gramWeight": 1,
+          "id": 301375,
+          "modifier": "64233",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup, NFS",
+          "gramWeight": 50,
+          "id": 301379,
+          "modifier": "10010",
+          "rank": 6,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 18,
+          "id": 301381,
+          "modifier": "90000",
+          "rank": 8,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cracker",
+          "gramWeight": 3,
+          "id": 301374,
+          "modifier": "60609",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 small or medium single serving bag",
+          "gramWeight": 45,
+          "id": 301376,
+          "modifier": "64648",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup, bite size",
+          "gramWeight": 60,
+          "id": 301380,
+          "modifier": "10023",
+          "rank": 7,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 large single serving bag",
+          "gramWeight": 85,
+          "id": 301377,
+          "modifier": "64541",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 229.92604
+    },
+    {
+      "fdcId": 2710168,
+      "dataType": "Survey (FNDDS)",
+      "description": "Ghee, clarified butter",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Butter and animal fats",
+      "foodCode": 81204000,
+      "foodMeasures": [
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 14,
+          "id": 309529,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 224,
+          "id": 309527,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 tablespoon",
+          "gramWeight": 14,
+          "id": 309528,
+          "modifier": "21000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 225.3288
+    },
+    {
+      "fdcId": 2262074,
+      "dataType": "Foundation",
+      "description": "Almond butter, creamy",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Nut and Seed Products",
+      "ndbNumber": 12195,
+      "foodMeasures": [],
+      "publishedDate": "2022-04-28",
+      "score": 225.17892
+    },
+    {
+      "fdcId": 173412,
+      "dataType": "SR Legacy",
+      "description": "Butter oil, anhydrous",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Dairy and Egg Products",
+      "ndbNumber": 1003,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 225.17892
+    },
+    {
+      "fdcId": 2710161,
+      "dataType": "Survey (FNDDS)",
+      "description": "Butter replacement, liquid",
+      "additionalDescriptions": "spray;liquid margarine",
+      "commonNames": "",
+      "foodCategory": "Margarine",
+      "foodCode": 81103090,
+      "foodMeasures": [
+        {
+          "disseminationText": "Guideline amount on large sandwich",
+          "gramWeight": 28,
+          "id": 309502,
+          "modifier": "64547",
+          "rank": 6,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 224,
+          "id": 309497,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 14,
+          "id": 309503,
+          "modifier": "90000",
+          "rank": 7,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 tablespoon",
+          "gramWeight": 14,
+          "id": 309498,
+          "modifier": "21000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 spray",
+          "gramWeight": 0.25,
+          "id": 309499,
+          "modifier": "63926",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount on regular sandwich",
+          "gramWeight": 14,
+          "id": 309501,
+          "modifier": "64546",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per slice of bread/roll",
+          "gramWeight": 7,
+          "id": 309500,
+          "modifier": "63484",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 225.17892
+    },
+    {
+      "fdcId": 790508,
+      "dataType": "Foundation",
+      "description": "Butter, stick, salted",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Dairy and Egg Products",
+      "ndbNumber": 1001,
+      "foodMeasures": [],
+      "publishedDate": "2020-04-01",
+      "score": 225.17892
+    },
+    {
+      "fdcId": 789828,
+      "dataType": "Foundation",
+      "description": "Butter, stick, unsalted",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Dairy and Egg Products",
+      "ndbNumber": 1145,
+      "foodMeasures": [],
+      "publishedDate": "2020-04-01",
+      "score": 225.17892
+    },
+    {
+      "fdcId": 173411,
+      "dataType": "SR Legacy",
+      "description": "Butter, whipped, with salt",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Dairy and Egg Products",
+      "ndbNumber": 1002,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 225.17892
+    }
+  ]
+}

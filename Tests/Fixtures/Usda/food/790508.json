@@ -1,0 +1,253 @@
+{
+  "fdcId": 790508,
+  "description": "Butter, stick, salted",
+  "publicationDate": "4/1/2020",
+  "dataType": "Foundation",
+  "foodClass": "FinalFood",
+  "inputFoods": [
+    {
+      "id": 78243,
+      "foodDescription": "BUTTER, STICK, SALTED",
+      "inputFood": {
+        "fdcId": 790404,
+        "description": "BUTTER, STICK, SALTED",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 78238,
+      "foodDescription": "BUTTER, STICK, SALTED",
+      "inputFood": {
+        "fdcId": 790312,
+        "description": "BUTTER, STICK, SALTED",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 78248,
+      "foodDescription": "BUTTER, STICK, SALTED",
+      "inputFood": {
+        "fdcId": 790491,
+        "description": "BUTTER, STICK, SALTED",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 78241,
+      "foodDescription": "BUTTER, STICK, SALTED",
+      "inputFood": {
+        "fdcId": 790364,
+        "description": "BUTTER, STICK, SALTED",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 78242,
+      "foodDescription": "BUTTER, STICK, SALTED",
+      "inputFood": {
+        "fdcId": 790382,
+        "description": "BUTTER, STICK, SALTED",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 78245,
+      "foodDescription": "BUTTER, STICK, SALTED",
+      "inputFood": {
+        "fdcId": 790438,
+        "description": "BUTTER, STICK, SALTED",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 78240,
+      "foodDescription": "BUTTER, STICK, SALTED",
+      "inputFood": {
+        "fdcId": 790344,
+        "description": "BUTTER, STICK, SALTED",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 78246,
+      "foodDescription": "BUTTER, STICK, SALTED",
+      "inputFood": {
+        "fdcId": 790459,
+        "description": "BUTTER, STICK, SALTED",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 78244,
+      "foodDescription": "BUTTER, STICK, SALTED",
+      "inputFood": {
+        "fdcId": 790419,
+        "description": "BUTTER, STICK, SALTED",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 78236,
+      "foodDescription": "BUTTER, STICK, SALTED",
+      "inputFood": {
+        "fdcId": 790277,
+        "description": "BUTTER, STICK, SALTED",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 78247,
+      "foodDescription": "BUTTER, STICK, SALTED",
+      "inputFood": {
+        "fdcId": 790475,
+        "description": "BUTTER, STICK, SALTED",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 78239,
+      "foodDescription": "BUTTER, STICK, SALTED",
+      "inputFood": {
+        "fdcId": 790327,
+        "description": "BUTTER, STICK, SALTED",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 78237,
+      "foodDescription": "BUTTER, STICK, SALTED",
+      "inputFood": {
+        "fdcId": 790294,
+        "description": "BUTTER, STICK, SALTED",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    }
+  ],
+  "foodComponents": [],
+  "foodAttributes": [],
+  "nutrientConversionFactors": [],
+  "ndbNumber": 1001,
+  "isHistoricalReference": false,
+  "foodCategory": {
+    "id": 1,
+    "code": "0100",
+    "description": "Dairy and Egg Products"
+  }
+}

@@ -1,0 +1,564 @@
+{
+  "totalHits": 498,
+  "currentPage": 1,
+  "totalPages": 20,
+  "pageList": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "foodSearchCriteria": {
+    "dataType": [
+      "Foundation",
+      "SR Legacy",
+      "Survey (FNDDS)"
+    ],
+    "query": "brown sugar",
+    "generalSearchInput": "brown sugar",
+    "pageNumber": 1,
+    "numberOfResultsPerPage": 50,
+    "pageSize": 25,
+    "requireAllWords": false,
+    "foodTypes": [
+      "Foundation",
+      "SR Legacy",
+      "Survey (FNDDS)"
+    ]
+  },
+  "foods": [
+    {
+      "fdcId": 2710260,
+      "dataType": "Survey (FNDDS)",
+      "description": "Sugar, brown",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Sugars and honey",
+      "foodCode": 91102010,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 teaspoon, NFS",
+          "gramWeight": 4.6,
+          "id": 309891,
+          "modifier": "22001",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per fl oz of beverage",
+          "gramWeight": 1.4,
+          "id": 309892,
+          "modifier": "63480",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 cup, NFS",
+          "gramWeight": 220,
+          "id": 309890,
+          "modifier": "10010",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 9,
+          "id": 309893,
+          "modifier": "90000",
+          "rank": 9,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 614.1377
+    },
+    {
+      "fdcId": 168833,
+      "dataType": "SR Legacy",
+      "description": "Sugars, brown",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Sweets",
+      "ndbNumber": 19334,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 614.1377
+    },
+    {
+      "fdcId": 170675,
+      "dataType": "SR Legacy",
+      "description": "Sweeteners, sugar substitute, granulated, brown",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Sweets",
+      "ndbNumber": 19909,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 478.2147
+    },
+    {
+      "fdcId": 172801,
+      "dataType": "SR Legacy",
+      "description": "Toaster pastries, brown-sugar-cinnamon",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Baked Products",
+      "ndbNumber": 18361,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 478.2147
+    },
+    {
+      "fdcId": 170672,
+      "dataType": "SR Legacy",
+      "description": "Sweeteners, for baking, brown, contains sugar and sucralose",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Sweets",
+      "ndbNumber": 19906,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 445.37753
+    },
+    {
+      "fdcId": 173920,
+      "dataType": "SR Legacy",
+      "description": "Cereals, oats, instant, fortified, maple and brown sugar, dry",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Breakfast Cereals",
+      "ndbNumber": 8680,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 391.62027
+    },
+    {
+      "fdcId": 173907,
+      "dataType": "SR Legacy",
+      "description": "Cereals, QUAKER, Instant Oatmeal, maple and brown sugar, dry",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Breakfast Cereals",
+      "ndbNumber": 8130,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 391.62027
+    },
+    {
+      "fdcId": 174659,
+      "dataType": "SR Legacy",
+      "description": "Cereals ready-to-eat, QUAKER, Maple Brown Sugar LIFE Cereal",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Breakfast Cereals",
+      "ndbNumber": 8628,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 369.34085
+    },
+    {
+      "fdcId": 174637,
+      "dataType": "SR Legacy",
+      "description": "Cereals, QUAKER, Instant Oatmeal, DINOSAUR EGGS, Brown Sugar, dry",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Breakfast Cereals",
+      "ndbNumber": 8411,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 369.34085
+    },
+    {
+      "fdcId": 173922,
+      "dataType": "SR Legacy",
+      "description": "Cereals, QUAKER, Weight Control Instant Oatmeal, maple and brown sugar",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Breakfast Cereals",
+      "ndbNumber": 8686,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 369.34085
+    },
+    {
+      "fdcId": 172999,
+      "dataType": "SR Legacy",
+      "description": "Cereals, MALT-O-MEAL, Maple & Brown Sugar Hot Wheat Cereal, dry",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Breakfast Cereals",
+      "ndbNumber": 8489,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 331.62567
+    },
+    {
+      "fdcId": 169688,
+      "dataType": "SR Legacy",
+      "description": "Snacks, KELLOGG, KELLOGG'S Low Fat Granola Bar, Crunchy Almond/Brown Sugar",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Snacks",
+      "ndbNumber": 19439,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 331.62567
+    },
+    {
+      "fdcId": 2710262,
+      "dataType": "Survey (FNDDS)",
+      "description": "Sugar substitute and sugar blend",
+      "additionalDescriptions": "Domino Light",
+      "commonNames": "",
+      "foodCategory": "Sugar substitutes",
+      "foodCode": 91106010,
+      "foodMeasures": [
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 4,
+          "id": 309900,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 teaspoon",
+          "gramWeight": 2,
+          "id": 309898,
+          "modifier": "22000",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Guideline amount per fl oz of beverage",
+          "gramWeight": 0.3,
+          "id": 309899,
+          "modifier": "63480",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 307.8795
+    },
+    {
+      "fdcId": 2709033,
+      "dataType": "Survey (FNDDS)",
+      "description": "Beans and brown rice",
+      "additionalDescriptions": "peas;lentils;all other beans except red, black, or pinto",
+      "commonNames": "",
+      "foodCategory": "Bean, pea, legume dishes",
+      "foodCode": 58161320,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 170,
+          "id": 305545,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 170,
+          "id": 305546,
+          "modifier": "90000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 307.0834
+    },
+    {
+      "fdcId": 2707847,
+      "dataType": "Survey (FNDDS)",
+      "description": "Bread, Boston Brown",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Biscuits, muffins, quick breads",
+      "foodCode": 52401000,
+      "foodMeasures": [
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 45,
+          "id": 300095,
+          "modifier": "90000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 slice",
+          "gramWeight": 45,
+          "id": 300094,
+          "modifier": "61935",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 307.0834
+    },
+    {
+      "fdcId": 2779256,
+      "dataType": "Foundation",
+      "description": "Brown rice, puffed",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 100428,
+      "foodMeasures": [],
+      "publishedDate": "2026-10-29",
+      "score": 307.0834
+    },
+    {
+      "fdcId": 169025,
+      "dataType": "SR Legacy",
+      "description": "DENNY'S, hash browns",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Restaurant Foods",
+      "ndbNumber": 36030,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 307.0834
+    },
+    {
+      "fdcId": 1104812,
+      "dataType": "Foundation",
+      "description": "Flour, rice, brown",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 20090,
+      "foodMeasures": [],
+      "publishedDate": "2020-10-30",
+      "score": 307.0834
+    },
+    {
+      "fdcId": 171565,
+      "dataType": "SR Legacy",
+      "description": "Gravy, brown, dry",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Soups, Sauces, and Gravies",
+      "ndbNumber": 6118,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 307.0834
+    },
+    {
+      "fdcId": 173298,
+      "dataType": "SR Legacy",
+      "description": "McDONALD'S, Hash Brown",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Fast Foods",
+      "ndbNumber": 21319,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 307.0834
+    },
+    {
+      "fdcId": 168898,
+      "dataType": "SR Legacy",
+      "description": "Rice flour, brown",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 20090,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 307.0834
+    },
+    {
+      "fdcId": 2707988,
+      "dataType": "Survey (FNDDS)",
+      "description": "Cookie, sugar or plain, sugar free",
+      "additionalDescriptions": "Murray Sugar Free Cookies",
+      "commonNames": "",
+      "foodCategory": "Cookies and brownies",
+      "foodCode": 53260400,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 large",
+          "gramWeight": 45,
+          "id": 300755,
+          "modifier": "60919",
+          "rank": 6,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 60,
+          "id": 300751,
+          "modifier": "90000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 medium",
+          "gramWeight": 30,
+          "id": 300754,
+          "modifier": "61238",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 miniature/bite size",
+          "gramWeight": 5,
+          "id": 300752,
+          "modifier": "64233",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 small",
+          "gramWeight": 20,
+          "id": 300753,
+          "modifier": "62015",
+          "rank": 4,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 300.6988
+    },
+    {
+      "fdcId": 2707989,
+      "dataType": "Survey (FNDDS)",
+      "description": "Cookie, sugar wafer, sugar free",
+      "additionalDescriptions": "Murray Sugar Free Wafers Vanilla Creme;all flavors",
+      "commonNames": "",
+      "foodCategory": "Cookies and brownies",
+      "foodCode": 53260500,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 small",
+          "gramWeight": 4,
+          "id": 300756,
+          "modifier": "62015",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 medium",
+          "gramWeight": 8,
+          "id": 300757,
+          "modifier": "61238",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 24,
+          "id": 300759,
+          "modifier": "90000",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 large",
+          "gramWeight": 9,
+          "id": 300758,
+          "modifier": "60919",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 298.80063
+    },
+    {
+      "fdcId": 2709081,
+      "dataType": "Survey (FNDDS)",
+      "description": "Flavored rice, brown and wild",
+      "additionalDescriptions": "flavored brown rice",
+      "commonNames": "",
+      "foodCategory": "Rice mixed dishes",
+      "foodCode": 58163360,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 cup",
+          "gramWeight": 217,
+          "id": 305648,
+          "modifier": "10205",
+          "rank": 1,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 163,
+          "id": 305649,
+          "modifier": "90000",
+          "rank": 2,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 296.39322
+    },
+    {
+      "fdcId": 169865,
+      "dataType": "SR Legacy",
+      "description": "Babyfood, peas and brown rice",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Baby Foods",
+      "ndbNumber": 42279,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 282.66074
+    }
+  ]
+}

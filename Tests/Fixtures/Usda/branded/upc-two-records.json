@@ -1,0 +1,55 @@
+{
+  "totalHits": 2,
+  "currentPage": 1,
+  "totalPages": 1,
+  "pageList": [
+    1
+  ],
+  "foodSearchCriteria": {
+    "dataType": [
+      "Branded"
+    ],
+    "query": "011110870995 01111087099 0011110870995",
+    "generalSearchInput": "011110870995 01111087099 0011110870995",
+    "pageNumber": 1,
+    "numberOfResultsPerPage": 50,
+    "pageSize": 10,
+    "requireAllWords": false,
+    "foodTypes": [
+      "Branded"
+    ]
+  },
+  "foods": [
+    {
+      "fdcId": 2455329,
+      "dataType": "Branded",
+      "description": "ARCTIC BLASTERS SHORTCAKE BARS, STRAWBERRY",
+      "foodCategory": "Ice Cream & Frozen Yogurt",
+      "brandOwner": "The Kroger Co.",
+      "brandName": "KROGER",
+      "gtinUpc": "01111087099",
+      "packageWeight": "20 fl oz/591 mL",
+      "servingSize": 52.0,
+      "servingSizeUnit": "g",
+      "householdServingFullText": "1 BAR",
+      "foodMeasures": [],
+      "publishedDate": "2023-01-26",
+      "score": -423.36118
+    },
+    {
+      "fdcId": 2040133,
+      "dataType": "Branded",
+      "description": "ICE CREAM BARS",
+      "foodCategory": "Ice Cream & Frozen Yogurt",
+      "brandOwner": "The Kroger Co.",
+      "brandName": "KROGER",
+      "gtinUpc": "011110870995",
+      "servingSize": 52.0,
+      "servingSizeUnit": "g",
+      "householdServingFullText": "1 BAR",
+      "foodMeasures": [],
+      "publishedDate": "2021-10-28",
+      "score": -423.36118
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "totalHits": 165,
+  "currentPage": 1,
+  "totalPages": 7,
+  "pageList": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "foodSearchCriteria": {
+    "dataType": [
+      "Foundation",
+      "SR Legacy",
+      "Survey (FNDDS)"
+    ],
+    "query": "flour",
+    "generalSearchInput": "flour",
+    "pageNumber": 1,
+    "numberOfResultsPerPage": 50,
+    "pageSize": 25,
+    "requireAllWords": false,
+    "foodTypes": [
+      "Foundation",
+      "SR Legacy",
+      "Survey (FNDDS)"
+    ]
+  },
+  "foods": [
+    {
+      "fdcId": 170684,
+      "dataType": "SR Legacy",
+      "description": "Arrowroot flour",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 20003,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 173755,
+      "dataType": "SR Legacy",
+      "description": "Carob flour",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Legumes and Legume Products",
+      "ndbNumber": 16055,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 2003586,
+      "dataType": "Foundation",
+      "description": "Flour, 00",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 100268,
+      "foodMeasures": [],
+      "publishedDate": "2021-10-28",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 2261420,
+      "dataType": "Foundation",
+      "description": "Flour, almond",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Nut and Seed Products",
+      "ndbNumber": 100273,
+      "foodMeasures": [],
+      "publishedDate": "2022-04-28",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 2512371,
+      "dataType": "Foundation",
+      "description": "Flour, amaranth",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 100287,
+      "foodMeasures": [],
+      "publishedDate": "2023-04-20",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 2512376,
+      "dataType": "Foundation",
+      "description": "Flour, barley",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 20130,
+      "foodMeasures": [],
+      "publishedDate": "2023-04-20",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 2512374,
+      "dataType": "Foundation",
+      "description": "Flour, buckwheat",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 20011,
+      "foodMeasures": [],
+      "publishedDate": "2023-04-20",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 2512377,
+      "dataType": "Foundation",
+      "description": "Flour, cassava",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Vegetables and Vegetable Products",
+      "ndbNumber": 100291,
+      "foodMeasures": [],
+      "publishedDate": "2023-04-20",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 2515377,
+      "dataType": "Foundation",
+      "description": "Flour, chestnut",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Nut and Seed Products",
+      "ndbNumber": 100292,
+      "foodMeasures": [],
+      "publishedDate": "2023-04-20",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 2515382,
+      "dataType": "Foundation",
+      "description": "Flour, coconut",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Nut and Seed Products",
+      "ndbNumber": 100293,
+      "foodMeasures": [],
+      "publishedDate": "2023-04-20",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 2261422,
+      "dataType": "Foundation",
+      "description": "Flour, potato",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Vegetables and Vegetable Products",
+      "ndbNumber": 11413,
+      "foodMeasures": [],
+      "publishedDate": "2022-04-28",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 2512372,
+      "dataType": "Foundation",
+      "description": "Flour, quinoa",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 100288,
+      "foodMeasures": [],
+      "publishedDate": "2023-04-20",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 2512375,
+      "dataType": "Foundation",
+      "description": "Flour, rye",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 100290,
+      "foodMeasures": [],
+      "publishedDate": "2023-04-20",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 2512373,
+      "dataType": "Foundation",
+      "description": "Flour, sorghum",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 100289,
+      "foodMeasures": [],
+      "publishedDate": "2023-04-20",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 172023,
+      "dataType": "SR Legacy",
+      "description": "Millet flour",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 20647,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 168446,
+      "dataType": "SR Legacy",
+      "description": "Potato flour",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Vegetables and Vegetable Products",
+      "ndbNumber": 11413,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 2707824,
+      "dataType": "Survey (FNDDS)",
+      "description": "Tortilla, flour",
+      "additionalDescriptions": "spinach, tomato, and other flavors",
+      "commonNames": "",
+      "foodCategory": "Tortillas",
+      "foodCode": 52215200,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 medium",
+          "gramWeight": 45,
+          "id": 299971,
+          "modifier": "61238",
+          "rank": 14,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 extra large",
+          "gramWeight": 104,
+          "id": 299973,
+          "modifier": "60749",
+          "rank": 16,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 small",
+          "gramWeight": 33,
+          "id": 299970,
+          "modifier": "62015",
+          "rank": 13,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 large",
+          "gramWeight": 71,
+          "id": 299972,
+          "modifier": "60919",
+          "rank": 15,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 56,
+          "id": 299969,
+          "modifier": "90000",
+          "rank": 11,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 374.67343
+    },
+    {
+      "fdcId": 2707827,
+      "dataType": "Survey (FNDDS)",
+      "description": "Taco shell, flour",
+      "additionalDescriptions": "flour tostada shell;taco salad shell;fried flour tortilla",
+      "commonNames": "",
+      "foodCategory": "Tortillas",
+      "foodCode": 52215350,
+      "foodMeasures": [
+        {
+          "disseminationText": "1 medium",
+          "gramWeight": 45,
+          "id": 299985,
+          "modifier": "61238",
+          "rank": 6,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 small",
+          "gramWeight": 33,
+          "id": 299984,
+          "modifier": "62015",
+          "rank": 5,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "Quantity not specified",
+          "gramWeight": 45,
+          "id": 299983,
+          "modifier": "90000",
+          "rank": 3,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        },
+        {
+          "disseminationText": "1 large",
+          "gramWeight": 71,
+          "id": 299986,
+          "modifier": "60919",
+          "rank": 7,
+          "measureUnitAbbreviation": "undetermined",
+          "measureUnitName": "undetermined",
+          "measureUnitId": 9999
+        }
+      ],
+      "publishedDate": "2024-10-31",
+      "score": 360.85535
+    },
+    {
+      "fdcId": 169739,
+      "dataType": "SR Legacy",
+      "description": "Barley flour or meal",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 20130,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 342.27237
+    },
+    {
+      "fdcId": 169740,
+      "dataType": "SR Legacy",
+      "description": "Barley malt flour",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 20131,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 342.27237
+    },
+    {
+      "fdcId": 174288,
+      "dataType": "SR Legacy",
+      "description": "Chickpea flour (besan)",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Legumes and Legume Products",
+      "ndbNumber": 16157,
+      "foodMeasures": [],
+      "publishedDate": "2019-04-01",
+      "score": 342.27237
+    },
+    {
+      "fdcId": 1104812,
+      "dataType": "Foundation",
+      "description": "Flour, rice, brown",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 20090,
+      "foodMeasures": [],
+      "publishedDate": "2020-10-30",
+      "score": 342.27237
+    },
+    {
+      "fdcId": 1104867,
+      "dataType": "Foundation",
+      "description": "Flour, rice, glutinous",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 100257,
+      "foodMeasures": [],
+      "publishedDate": "2020-10-30",
+      "score": 342.27237
+    },
+    {
+      "fdcId": 2003589,
+      "dataType": "Foundation",
+      "description": "Flour, semolina, fine",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Cereal Grains and Pasta",
+      "ndbNumber": 100270,
+      "foodMeasures": [],
+      "publishedDate": "2021-10-28",
+      "score": 342.27237
+    },
+    {
+      "fdcId": 1104705,
+      "dataType": "Foundation",
+      "description": "Flour, soy, defatted",
+      "additionalDescriptions": "",
+      "commonNames": "",
+      "foodCategory": "Legumes and Legume Products",
+      "ndbNumber": 16117,
+      "foodMeasures": [],
+      "publishedDate": "2020-10-30",
+      "score": 342.27237
+    }
+  ]
+}

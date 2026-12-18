@@ -1,0 +1,157 @@
+{
+  "fdcId": 790646,
+  "description": "Onions, yellow, raw",
+  "publicationDate": "4/1/2020",
+  "foodPortions": [
+    {
+      "id": 234698,
+      "dataPoints": 44,
+      "gramWeight": 143.0,
+      "sequenceNumber": 1,
+      "amount": 1.0,
+      "modifier": "Edible",
+      "minDateAcquired": "11/26/2019",
+      "measureUnit": {
+        "id": 1120,
+        "name": "Onion",
+        "abbreviation": "Onion"
+      },
+      "minYearAcquired": 2019
+    },
+    {
+      "id": 312814,
+      "dataPoints": 0,
+      "gramWeight": 85.0,
+      "sequenceNumber": 1,
+      "amount": 1.0,
+      "measureUnit": {
+        "id": 1121,
+        "name": "RACC",
+        "abbreviation": "RACC"
+      }
+    }
+  ],
+  "dataType": "Foundation",
+  "foodClass": "FinalFood",
+  "scientificName": "Allium cepa",
+  "inputFoods": [
+    {
+      "id": 78260,
+      "foodDescription": "ONIONS, YELLOW",
+      "inputFood": {
+        "fdcId": 790634,
+        "description": "ONIONS, YELLOW",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 11,
+          "code": "1100",
+          "description": "Vegetables and Vegetable Products"
+        }
+      }
+    },
+    {
+      "id": 78255,
+      "foodDescription": "ONIONS, YELLOW",
+      "inputFood": {
+        "fdcId": 790578,
+        "description": "ONIONS, YELLOW",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 11,
+          "code": "1100",
+          "description": "Vegetables and Vegetable Products"
+        }
+      }
+    },
+    {
+      "id": 78259,
+      "foodDescription": "ONIONS, YELLOW",
+      "inputFood": {
+        "fdcId": 790623,
+        "description": "ONIONS, YELLOW",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 11,
+          "code": "1100",
+          "description": "Vegetables and Vegetable Products"
+        }
+      }
+    },
+    {
+      "id": 78258,
+      "foodDescription": "ONIONS, YELLOW",
+      "inputFood": {
+        "fdcId": 790612,
+        "description": "ONIONS, YELLOW",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 11,
+          "code": "1100",
+          "description": "Vegetables and Vegetable Products"
+        }
+      }
+    },
+    {
+      "id": 78256,
+      "foodDescription": "ONIONS, YELLOW",
+      "inputFood": {
+        "fdcId": 790589,
+        "description": "ONIONS, YELLOW",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 11,
+          "code": "1100",
+          "description": "Vegetables and Vegetable Products"
+        }
+      }
+    },
+    {
+      "id": 78257,
+      "foodDescription": "ONIONS, YELLOW",
+      "inputFood": {
+        "fdcId": 790600,
+        "description": "ONIONS, YELLOW",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 11,
+          "code": "1100",
+          "description": "Vegetables and Vegetable Products"
+        }
+      }
+    }
+  ],
+  "foodComponents": [],
+  "foodAttributes": [],
+  "nutrientConversionFactors": [],
+  "ndbNumber": 100253,
+  "isHistoricalReference": false,
+  "foodCategory": {
+    "id": 11,
+    "code": "1100",
+    "description": "Vegetables and Vegetable Products"
+  }
+}

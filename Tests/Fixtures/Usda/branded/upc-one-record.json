@@ -1,0 +1,40 @@
+{
+  "totalHits": 1,
+  "currentPage": 1,
+  "totalPages": 1,
+  "pageList": [
+    1
+  ],
+  "foodSearchCriteria": {
+    "dataType": [
+      "Branded"
+    ],
+    "query": "011150046244 01115004624 0011150046244",
+    "generalSearchInput": "011150046244 01115004624 0011150046244",
+    "pageNumber": 1,
+    "numberOfResultsPerPage": 50,
+    "pageSize": 10,
+    "requireAllWords": false,
+    "foodTypes": [
+      "Branded"
+    ]
+  },
+  "foods": [
+    {
+      "fdcId": 1853347,
+      "dataType": "Branded",
+      "description": "DICED TOMATOES",
+      "foodCategory": "Tomatoes",
+      "brandOwner": "Finlay Extracts & Ingredients USA, Inc.",
+      "brandName": "ROUNDY'S",
+      "gtinUpc": "011150046244",
+      "packageWeight": "14.5 oz/411 g",
+      "servingSize": 121.0,
+      "servingSizeUnit": "g",
+      "householdServingFullText": "0.5 cup",
+      "foodMeasures": [],
+      "publishedDate": "2021-07-29",
+      "score": -423.36118
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "fdcId": 789890,
+  "description": "Flour, wheat, all-purpose, enriched, bleached",
+  "publicationDate": "4/1/2020",
+  "foodPortions": [
+    {
+      "id": 312605,
+      "dataPoints": 0,
+      "gramWeight": 30.0,
+      "sequenceNumber": 1,
+      "amount": 1.0,
+      "measureUnit": {
+        "id": 1121,
+        "name": "RACC",
+        "abbreviation": "RACC"
+      }
+    }
+  ],
+  "dataType": "Foundation",
+  "foodClass": "FinalFood",
+  "inputFoods": [
+    {
+      "id": 78200,
+      "foodDescription": "FLOUR, ALL PURPOSE (ENRICHED) (BLEACHED)",
+      "inputFood": {
+        "fdcId": 789880,
+        "description": "FLOUR, ALL PURPOSE (ENRICHED) (BLEACHED)",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 20,
+          "code": "2000",
+          "description": "Cereal Grains and Pasta"
+        }
+      }
+    },
+    {
+      "id": 78195,
+      "foodDescription": "FLOUR, ALL PURPOSE (ENRICHED) (BLEACHED)",
+      "inputFood": {
+        "fdcId": 789829,
+        "description": "FLOUR, ALL PURPOSE (ENRICHED) (BLEACHED)",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 20,
+          "code": "2000",
+          "description": "Cereal Grains and Pasta"
+        }
+      }
+    },
+    {
+      "id": 78197,
+      "foodDescription": "FLOUR, ALL PURPOSE (ENRICHED) (BLEACHED)",
+      "inputFood": {
+        "fdcId": 789850,
+        "description": "FLOUR, ALL PURPOSE (ENRICHED) (BLEACHED)",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 20,
+          "code": "2000",
+          "description": "Cereal Grains and Pasta"
+        }
+      }
+    },
+    {
+      "id": 78196,
+      "foodDescription": "FLOUR, ALL PURPOSE (ENRICHED) (BLEACHED)",
+      "inputFood": {
+        "fdcId": 789839,
+        "description": "FLOUR, ALL PURPOSE (ENRICHED) (BLEACHED)",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 20,
+          "code": "2000",
+          "description": "Cereal Grains and Pasta"
+        }
+      }
+    },
+    {
+      "id": 78199,
+      "foodDescription": "FLOUR, ALL PURPOSE (ENRICHED) (BLEACHED)",
+      "inputFood": {
+        "fdcId": 789870,
+        "description": "FLOUR, ALL PURPOSE (ENRICHED) (BLEACHED)",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 20,
+          "code": "2000",
+          "description": "Cereal Grains and Pasta"
+        }
+      }
+    },
+    {
+      "id": 78198,
+      "foodDescription": "FLOUR, ALL PURPOSE (ENRICHED) (BLEACHED)",
+      "inputFood": {
+        "fdcId": 789860,
+        "description": "FLOUR, ALL PURPOSE (ENRICHED) (BLEACHED)",
+        "publicationDate": "4/1/2020",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 20,
+          "code": "2000",
+          "description": "Cereal Grains and Pasta"
+        }
+      }
+    }
+  ],
+  "foodComponents": [],
+  "foodAttributes": [],
+  "nutrientConversionFactors": [
+    {
+      "id": 22725,
+      "proteinValue": 4.05,
+      "fatValue": 8.37,
+      "carbohydrateValue": 4.12,
+      "type": ".CalorieConversionFactor",
+      "name": "Calories From Proximates"
+    }
+  ],
+  "ndbNumber": 20081,
+  "isHistoricalReference": false,
+  "foodCategory": {
+    "id": 20,
+    "code": "2000",
+    "description": "Cereal Grains and Pasta"
+  }
+}

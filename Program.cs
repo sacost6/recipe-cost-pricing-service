@@ -1,12 +1,12 @@
 using RecipeCost.Pricing.Application;
 using RecipeCost.Pricing.Integrations;
-using RecipeCost.Pricing.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.AddGrpc();
 builder.Services.AddMemoryCache();
 builder.Services.AddSingleton<PricingCalculator>();
+builder.Services.AddSingleton(UsdaSearchData.LoadBundled());
+builder.Services.AddSingleton(UsdaRefuseData.LoadBundled());
 builder.Services.AddHttpClient<UsdaFoodDataClient>(client =>
 {
     client.BaseAddress = new Uri(
@@ -16,7 +16,6 @@ builder.Services.AddHttpClient<UsdaFoodDataClient>(client =>
 
 var app = builder.Build();
 
-app.MapGrpcService<PricingGrpcService>();
 app.MapPricingServiceHttpApi();
 app.MapGet("/", () => Results.Ok(new { service = "recipe-cost-pricing" }));
 

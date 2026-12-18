@@ -1,0 +1,168 @@
+{
+  "foodClass": "Survey",
+  "description": "Onions, raw",
+  "foodAttributes": [
+    {
+      "id": 3316874,
+      "value": "red onions",
+      "foodAttributeType": {
+        "id": 1001,
+        "name": "Additional Description",
+        "description": "Additional descriptions for the food."
+      },
+      "rank": 1
+    },
+    {
+      "id": 3316875,
+      "value": "onions, NFS",
+      "foodAttributeType": {
+        "id": 1001,
+        "name": "Additional Description",
+        "description": "Additional descriptions for the food."
+      },
+      "rank": 2
+    },
+    {
+      "id": 3323235,
+      "value": "Moisture change: 0%",
+      "foodAttributeType": {
+        "id": 1002,
+        "name": "Adjustments",
+        "description": "Adjustments made to foods, including moisture changes"
+      }
+    },
+    {
+      "id": 3307137,
+      "name": "WWEIA Category number",
+      "value": "6414",
+      "foodAttributeType": {
+        "id": 999,
+        "name": "Attribute",
+        "description": "Generic attributes"
+      }
+    },
+    {
+      "id": 3307138,
+      "name": "WWEIA Category description",
+      "value": "Onions",
+      "foodAttributeType": {
+        "id": 999,
+        "name": "Attribute",
+        "description": "Generic attributes"
+      }
+    }
+  ],
+  "foodCode": "75117020",
+  "startDate": "1/1/2021",
+  "endDate": "12/31/2023",
+  "wweiaFoodCategory": {
+    "wweiaFoodCategoryDescription": "Onions",
+    "wweiaFoodCategoryCode": 3307138
+  },
+  "fdcId": 2709795,
+  "dataType": "Survey (FNDDS)",
+  "foodPortions": [
+    {
+      "id": 308297,
+      "measureUnit": {
+        "id": 9999,
+        "name": "undetermined",
+        "abbreviation": "undetermined"
+      },
+      "modifier": "10205",
+      "gramWeight": 160,
+      "portionDescription": "1 cup",
+      "sequenceNumber": 3
+    },
+    {
+      "id": 308298,
+      "measureUnit": {
+        "id": 9999,
+        "name": "undetermined",
+        "abbreviation": "undetermined"
+      },
+      "modifier": "62368",
+      "gramWeight": 148,
+      "portionDescription": "1 whole",
+      "sequenceNumber": 4
+    },
+    {
+      "id": 308299,
+      "measureUnit": {
+        "id": 9999,
+        "name": "undetermined",
+        "abbreviation": "undetermined"
+      },
+      "modifier": "90000",
+      "gramWeight": 15,
+      "portionDescription": "Quantity not specified",
+      "sequenceNumber": 5
+    },
+    {
+      "id": 308295,
+      "measureUnit": {
+        "id": 9999,
+        "name": "undetermined",
+        "abbreviation": "undetermined"
+      },
+      "modifier": "61935",
+      "gramWeight": 15,
+      "portionDescription": "1 slice",
+      "sequenceNumber": 1
+    },
+    {
+      "id": 308296,
+      "measureUnit": {
+        "id": 9999,
+        "name": "undetermined",
+        "abbreviation": "undetermined"
+      },
+      "modifier": "61820",
+      "gramWeight": 5,
+      "portionDescription": "1 ring",
+      "sequenceNumber": 2
+    }
+  ],
+  "publicationDate": "10/31/2024",
+  "inputFoods": [
+    {
+      "id": 140286,
+      "unit": "GM",
+      "portionDescription": "NONE",
+      "portionCode": "0",
+      "foodDescription": "Onions, white, raw",
+      "retentionCode": 0,
+      "ingredientCode": 100255,
+      "ingredientDescription": "Onions, white, raw",
+      "ingredientWeight": 30,
+      "amount": 30,
+      "sequenceNumber": 2
+    },
+    {
+      "id": 140285,
+      "unit": "GM",
+      "portionDescription": "NONE",
+      "portionCode": "0",
+      "foodDescription": "Onions, yellow, raw",
+      "retentionCode": 0,
+      "ingredientCode": 100253,
+      "ingredientDescription": "Onions, yellow, raw",
+      "ingredientWeight": 60,
+      "amount": 60,
+      "sequenceNumber": 1
+    },
+    {
+      "id": 140287,
+      "unit": "GM",
+      "portionDescription": "NONE",
+      "portionCode": "0",
+      "foodDescription": "Onions, red, raw",
+      "retentionCode": 0,
+      "ingredientCode": 100252,
+      "ingredientDescription": "Onions, red, raw",
+      "ingredientWeight": 10,
+      "amount": 10,
+      "sequenceNumber": 3
+    }
+  ]
+}

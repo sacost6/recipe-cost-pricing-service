@@ -1,0 +1,21 @@
+{
+  "totalHits": 0,
+  "currentPage": 1,
+  "totalPages": 0,
+  "pageList": [],
+  "foodSearchCriteria": {
+    "dataType": [
+      "Branded"
+    ],
+    "query": "011110883186",
+    "generalSearchInput": "011110883186",
+    "pageNumber": 1,
+    "numberOfResultsPerPage": 50,
+    "pageSize": 5,
+    "requireAllWords": false,
+    "foodTypes": [
+      "Branded"
+    ]
+  },
+  "foods": []
+}

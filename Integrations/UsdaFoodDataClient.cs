@@ -2,7 +2,6 @@ using System.Globalization;
 using System.Net;
 using System.Net.Http.Json;
 using System.Text.Json;
-using System.Text.RegularExpressions;
 using Microsoft.Extensions.Caching.Memory;
 
 namespace RecipeCost.Pricing.Integrations;
@@ -13,6 +12,12 @@ public sealed record UsdaFoodSearchResult(
     string Description,
     string? BrandOwner);
 
+/// <param name="DensityGramsPerMl">Edible grams per millilitre.</param>
+/// <param name="NdbNumber">The food's SR28 number, which links it to USDA's refuse data. FNDDS foods have none.</param>
+/// <param name="RefusePercent">
+/// The share of the food as bought that isn't eaten, from SR28. 0 when USDA lists none.
+/// </param>
+/// <param name="RefuseDescription">What the refuse is ("Stem ends, sprouts and defects"), when there is some.</param>
 public sealed record UsdaDensitySuggestion(
     int FdcId,
     string DataType,
@@ -22,7 +27,10 @@ public sealed record UsdaDensitySuggestion(
     string PortionDescription,
     string MeasureUnit,
     decimal GramWeight,
-    decimal DensityGramsPerMl);
+    decimal DensityGramsPerMl,
+    int? NdbNumber,
+    decimal RefusePercent,
+    string? RefuseDescription);
 
 public sealed class UsdaFoodDataException(int statusCode, string stage, string message)
     : Exception(message)
@@ -34,7 +42,9 @@ public sealed class UsdaFoodDataException(int statusCode, string stage, string m
 public sealed class UsdaFoodDataClient(
     HttpClient httpClient,
     IConfiguration configuration,
-    IMemoryCache cache)
+    IMemoryCache cache,
+    UsdaSearchData searchData,
+    UsdaRefuseData refuseData)
 {
     private static readonly string[] SupportedDataTypes =
     [
@@ -43,19 +53,10 @@ public sealed class UsdaFoodDataClient(
         "Survey (FNDDS)",
     ];
 
-    private static readonly (string Name, decimal Milliliters)[] VolumeMeasures =
-    [
-        ("milliliter", 1m), ("millilitre", 1m), ("ml", 1m),
-        ("milliliters", 1m), ("millilitres", 1m),
-        ("liter", 1000m), ("liters", 1000m), ("litre", 1000m), ("litres", 1000m), ("l", 1000m),
-        ("teaspoon", 4.928921594m), ("teaspoons", 4.928921594m), ("tsp", 4.928921594m),
-        ("tablespoon", 14.786764781m), ("tablespoons", 14.786764781m), ("tbsp", 14.786764781m), ("tbs", 14.786764781m),
-        ("fluid ounce", 29.573529563m), ("fluid ounces", 29.573529563m), ("fl oz", 29.573529563m),
-        ("cup", 236.588236500m), ("cups", 236.588236500m),
-        ("pint", 473.176473m), ("pints", 473.176473m), ("pt", 473.176473m),
-        ("quart", 946.352946m), ("quarts", 946.352946m), ("qt", 946.352946m),
-        ("gallon", 3785.411784m), ("gallons", 3785.411784m), ("gal", 3785.411784m),
-    ];
+    // USDA ranks by text alone, so staples can sit far down its list: all-purpose flour is
+    // 107th for "flour". Ask for a wide page (still one call), rank it here, and return the top.
+    private const int SearchPageSize = 200;
+    private const int SearchResultLimit = 25;
 
     private readonly string? _apiKey = configuration["USDA_FDC_API_KEY"];
 
@@ -83,7 +84,7 @@ public sealed class UsdaFoodDataClient(
             {
                 query = normalizedQuery,
                 dataType = SupportedDataTypes,
-                pageSize = 25,
+                pageSize = SearchPageSize,
             }),
         };
 
@@ -97,13 +98,20 @@ public sealed class UsdaFoodDataClient(
             throw new UsdaFoodDataException(502, "food search", "USDA returned an invalid search response.");
         }
 
-        var results = foods.EnumerateArray()
-            .Select(food => new UsdaFoodSearchResult(
+        var candidates = foods.EnumerateArray()
+            .Select(food => new UsdaSearchCandidate(
                 GetInt32(food, "fdcId"),
                 GetString(food, "dataType") ?? string.Empty,
                 GetString(food, "description") ?? string.Empty,
-                GetString(food, "brandOwner")))
+                GetString(food, "brandOwner"),
+                GetFoodCategory(food),
+                GetMeasureTexts(food)))
             .Where(food => food.FdcId > 0 && food.Description.Length > 0)
+            .ToArray();
+
+        var results = UsdaSearchRanker.Rank(normalizedQuery, candidates, searchData)
+            .Take(SearchResultLimit)
+            .Select(food => new UsdaFoodSearchResult(food.FdcId, food.DataType, food.Description, food.BrandOwner))
             .ToArray();
 
         cache.Set(cacheKey, results, TimeSpan.FromMinutes(30));
@@ -136,6 +144,8 @@ public sealed class UsdaFoodDataClient(
         var root = document.RootElement;
         var dataType = GetString(root, "dataType") ?? string.Empty;
         var description = GetString(root, "description") ?? string.Empty;
+        var ndbNumber = GetNdbNumber(root);
+        var refuse = ndbNumber is { } number ? refuseData.Find(number) : null;
         var suggestions = new List<UsdaDensitySuggestion>();
 
         if (root.TryGetProperty("foodPortions", out var portions) && portions.ValueKind == JsonValueKind.Array)
@@ -143,28 +153,25 @@ public sealed class UsdaFoodDataClient(
             foreach (var portion in portions.EnumerateArray())
             {
                 var portionId = GetInt32(portion, "id");
-                var amount = GetDecimal(portion, "amount");
                 var gramWeight = GetDecimal(portion, "gramWeight");
-                var portionDescription = GetString(portion, "portionDescription") ?? string.Empty;
-                var measureUnit = GetMeasureUnit(portion);
-
-                if (portionId <= 0 || amount <= 0 || gramWeight <= 0 ||
-                    !TryGetMillilitersPerUnit(measureUnit, portionDescription, out var millilitersPerUnit))
+                if (portionId <= 0 || gramWeight <= 0 || !UsdaPortionParser.TryRead(portion, out var volume))
                 {
                     continue;
                 }
 
-                var density = gramWeight / (amount * millilitersPerUnit);
                 suggestions.Add(new UsdaDensitySuggestion(
                     fdcId,
                     dataType,
                     description,
                     portionId,
-                    amount,
-                    portionDescription,
-                    measureUnit,
+                    volume.Amount,
+                    volume.Label,
+                    volume.Unit,
                     gramWeight,
-                    density));
+                    gramWeight / (volume.Amount * volume.MillilitersPerUnit),
+                    ndbNumber,
+                    refuse?.Percent ?? 0m,
+                    refuse?.Description));
             }
         }
 
@@ -219,47 +226,34 @@ public sealed class UsdaFoodDataClient(
         }
     }
 
-    private static string GetMeasureUnit(JsonElement portion)
+    // Search results give the category as text. Food details use an object, so accept both.
+    private static string? GetFoodCategory(JsonElement food)
     {
-        if (portion.TryGetProperty("measureUnit", out var unit) && unit.ValueKind == JsonValueKind.Object)
+        if (!food.TryGetProperty("foodCategory", out var category))
         {
-            return GetString(unit, "abbreviation") ?? GetString(unit, "name") ?? string.Empty;
+            return null;
         }
-        return string.Empty;
+
+        return category.ValueKind switch
+        {
+            JsonValueKind.String => category.GetString(),
+            JsonValueKind.Object => GetString(category, "description"),
+            _ => null,
+        };
     }
 
-    private static bool TryGetMillilitersPerUnit(
-        string measureUnit,
-        string portionDescription,
-        out decimal milliliters)
+    // Search results list portions only for FNDDS foods, as "1 cup" style text.
+    private static IReadOnlyList<string> GetMeasureTexts(JsonElement food)
     {
-        if (TryMatchMeasure(measureUnit, out milliliters))
+        if (!food.TryGetProperty("foodMeasures", out var measures) || measures.ValueKind != JsonValueKind.Array)
         {
-            return true;
+            return [];
         }
 
-        var match = Regex.Match(
-            portionDescription,
-            @"\b(?<unit>fluid\s+ounces?|fl\s*oz|millilit(?:er|re)s?|ml|lit(?:er|re)s?|l|teaspoons?|tsp|tablespoons?|tbsp|tbs|cups?|pints?|pt|quarts?|qt|gallons?|gal)\b",
-            RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
-        return match.Success && TryMatchMeasure(match.Groups["unit"].Value, out milliliters);
-    }
-
-    private static bool TryMatchMeasure(string value, out decimal milliliters)
-    {
-        var normalized = Regex.Replace(value.Trim().ToLowerInvariant(), @"[^\p{L}\p{N}]+", " ").Trim();
-        foreach (var measure in VolumeMeasures)
-        {
-            var measureName = Regex.Replace(measure.Name, @"[^\p{L}\p{N}]+", " ").Trim();
-            if (normalized == measureName || normalized.StartsWith(measureName + " ", StringComparison.Ordinal))
-            {
-                milliliters = measure.Milliliters;
-                return true;
-            }
-        }
-
-        milliliters = 0;
-        return false;
+        return measures.EnumerateArray()
+            .Select(measure => GetString(measure, "disseminationText"))
+            .OfType<string>()
+            .ToArray();
     }
 
     private static string? GetString(JsonElement element, string propertyName) =>
@@ -271,6 +265,27 @@ public sealed class UsdaFoodDataClient(
         element.TryGetProperty(propertyName, out var property) && property.TryGetInt32(out var value)
             ? value
             : 0;
+
+    /// <summary>SR Legacy foods give ndbNumber as a number (flour is 20081). Accept text too.</summary>
+    private static int? GetNdbNumber(JsonElement food)
+    {
+        if (!food.TryGetProperty("ndbNumber", out var property))
+        {
+            return null;
+        }
+
+        var number = property.ValueKind switch
+        {
+            JsonValueKind.Number when property.TryGetInt32(out var value) => value,
+            JsonValueKind.String when int.TryParse(
+                property.GetString(),
+                NumberStyles.None,
+                CultureInfo.InvariantCulture,
+                out var value) => value,
+            _ => 0,
+        };
+        return number > 0 ? number : null;
+    }
 
     private static decimal GetDecimal(JsonElement element, string propertyName)
     {

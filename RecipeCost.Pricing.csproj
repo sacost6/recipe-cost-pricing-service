@@ -6,13 +6,26 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <!-- Tests and their fixtures live under Tests/: keep them out of the service build and its publish output. -->
   <ItemGroup>
-    <Protobuf Include="Protos\greet.proto" GrpcServices="Server" />
-    <Protobuf Include="Protos\pricing.proto" GrpcServices="Server" />
+    <Compile Remove="Tests\**" />
+    <Content Remove="Tests\**" />
+    <None Remove="Tests\**" />
+  </ItemGroup>
+
+  <!--
+    USDA data that ships inside the assembly: search ranking data, built by
+    scripts/build_usda_search_data.py, and SR28 refuse, built by scripts/build_usda_refuse_data.py.
+  -->
+  <ItemGroup>
+    <Content Remove="Integrations\UsdaSearchData.json" />
+    <EmbeddedResource Include="Integrations\UsdaSearchData.json" LogicalName="UsdaSearchData.json" />
+    <Content Remove="Integrations\UsdaRefuseData.json" />
+    <EmbeddedResource Include="Integrations\UsdaRefuseData.json" LogicalName="UsdaRefuseData.json" />
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Grpc.AspNetCore" Version="2.64.0" />
+    <InternalsVisibleTo Include="RecipeCost.Pricing.Tests" />
   </ItemGroup>
 
 </Project>

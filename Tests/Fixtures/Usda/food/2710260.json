@@ -1,0 +1,110 @@
+{
+  "foodClass": "Survey",
+  "description": "Sugar, brown",
+  "foodAttributes": [
+    {
+      "id": 3323700,
+      "value": "Moisture change: 0%",
+      "foodAttributeType": {
+        "id": 1002,
+        "name": "Adjustments",
+        "description": "Adjustments made to foods, including moisture changes"
+      }
+    },
+    {
+      "id": 3308067,
+      "name": "WWEIA Category number",
+      "value": "8802",
+      "foodAttributeType": {
+        "id": 999,
+        "name": "Attribute",
+        "description": "Generic attributes"
+      }
+    },
+    {
+      "id": 3308068,
+      "name": "WWEIA Category description",
+      "value": "Sugars and honey",
+      "foodAttributeType": {
+        "id": 999,
+        "name": "Attribute",
+        "description": "Generic attributes"
+      }
+    }
+  ],
+  "foodCode": "91102010",
+  "startDate": "1/1/2021",
+  "endDate": "12/31/2023",
+  "wweiaFoodCategory": {
+    "wweiaFoodCategoryDescription": "Sugars and honey",
+    "wweiaFoodCategoryCode": 3308068
+  },
+  "fdcId": 2710260,
+  "dataType": "Survey (FNDDS)",
+  "foodPortions": [
+    {
+      "id": 309891,
+      "measureUnit": {
+        "id": 9999,
+        "name": "undetermined",
+        "abbreviation": "undetermined"
+      },
+      "modifier": "22001",
+      "gramWeight": 4.6,
+      "portionDescription": "1 teaspoon, NFS",
+      "sequenceNumber": 2
+    },
+    {
+      "id": 309892,
+      "measureUnit": {
+        "id": 9999,
+        "name": "undetermined",
+        "abbreviation": "undetermined"
+      },
+      "modifier": "63480",
+      "gramWeight": 1.4,
+      "portionDescription": "Guideline amount per fl oz of beverage",
+      "sequenceNumber": 3
+    },
+    {
+      "id": 309890,
+      "measureUnit": {
+        "id": 9999,
+        "name": "undetermined",
+        "abbreviation": "undetermined"
+      },
+      "modifier": "10010",
+      "gramWeight": 220,
+      "portionDescription": "1 cup, NFS",
+      "sequenceNumber": 1
+    },
+    {
+      "id": 309893,
+      "measureUnit": {
+        "id": 9999,
+        "name": "undetermined",
+        "abbreviation": "undetermined"
+      },
+      "modifier": "90000",
+      "gramWeight": 9,
+      "portionDescription": "Quantity not specified",
+      "sequenceNumber": 9
+    }
+  ],
+  "publicationDate": "10/31/2024",
+  "inputFoods": [
+    {
+      "id": 141694,
+      "unit": "GM",
+      "portionDescription": "NONE",
+      "portionCode": "0",
+      "foodDescription": "Sugars, brown",
+      "retentionCode": 0,
+      "ingredientCode": 19334,
+      "ingredientDescription": "Sugars, brown",
+      "ingredientWeight": 100,
+      "amount": 100,
+      "sequenceNumber": 1
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "fdcId": 746782,
+  "footnote": "Source number reflects the actual number of samples analyzed for a nutrient. Repeat nutrient analyses may have been done on the same sample with the values shown.",
+  "description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+  "publicationDate": "12/16/2019",
+  "foodPortions": [
+    {
+      "id": 187530,
+      "dataPoints": 3,
+      "gramWeight": 249.0,
+      "sequenceNumber": 1,
+      "amount": 1.0,
+      "modifier": "",
+      "minDateAcquired": "4/7/2018",
+      "measureUnit": {
+        "id": 1000,
+        "name": "cup",
+        "abbreviation": "cup"
+      },
+      "minYearAcquired": 2018
+    }
+  ],
+  "dataType": "Foundation",
+  "foodClass": "FinalFood",
+  "inputFoods": [
+    {
+      "id": 45327,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322842,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45313,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322689,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45317,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322715,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45306,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322560,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45314,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322696,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45322,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322763,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45307,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322566,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45316,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322708,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45325,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322814,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45310,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322628,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45324,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322793,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45328,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322851,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45321,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322740,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45319,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322727,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45323,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322769,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45326,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322836,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45318,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322721,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45315,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322702,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45309,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322612,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45329,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322871,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45308,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322588,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45311,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322647,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45312,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322666,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    },
+    {
+      "id": 45320,
+      "foodDescription": "MILK, WHOLE (WAVE 22E)",
+      "inputFood": {
+        "fdcId": 322734,
+        "description": "MILK, WHOLE (WAVE 22E)",
+        "publicationDate": "4/1/2019",
+        "foodAttributeTypes": [],
+        "foodClass": "Composite",
+        "totalRefuse": 0,
+        "dataType": "Sample",
+        "foodGroup": {
+          "id": 1,
+          "code": "0100",
+          "description": "Dairy and Egg Products"
+        }
+      }
+    }
+  ],
+  "foodComponents": [],
+  "foodAttributes": [],
+  "nutrientConversionFactors": [
+    {
+      "id": 22701,
+      "value": 6.38,
+      "type": ".ProteinConversionFactor",
+      "name": "Protein From Nitrogen"
+    },
+    {
+      "id": 22700,
+      "proteinValue": 4.27,
+      "fatValue": 8.79,
+      "carbohydrateValue": 3.87,
+      "type": ".CalorieConversionFactor",
+      "name": "Calories From Proximates"
+    }
+  ],
+  "ndbNumber": 1077,
+  "isHistoricalReference": false,
+  "foodCategory": {
+    "id": 1,
+    "code": "0100",
+    "description": "Dairy and Egg Products"
+  }
+}
